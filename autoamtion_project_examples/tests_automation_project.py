@@ -1,4 +1,5 @@
 import pytest
+import logging
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
@@ -6,6 +7,9 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common import TimeoutException, NoSuchElementException
+
+
+logger = logging.getLogger(__name__)
 
 
 @pytest.fixture(scope="module")
@@ -25,6 +29,7 @@ def driver_setup():
     Teardown:
         Automatically quits the driver after the test completes.
     """
+    logger.info("This is the fixture setup for driver")
     driver = webdriver.Chrome()
     driver.maximize_window()
     wait = WebDriverWait(driver, 10)
@@ -62,7 +67,8 @@ def test_login_valid_credentials(driver_setup):
     """
     driver, wait = driver_setup
     try:
-        # Locate username and password fields
+        logger.info("Locate username and password fields")
+
         username_field = wait.until(EC.presence_of_element_located((By.NAME, "email")))
         password_field = wait.until(EC.presence_of_element_located((By.NAME, "password")))
 
@@ -75,6 +81,7 @@ def test_login_valid_credentials(driver_setup):
         user_login = wait.until(EC.presence_of_element_located((By.XPATH, "//header[@id='header']//a//b")))
         assert user_login.text == "Hagai Tregerman", "User name does not match; login may have failed."
     except (TimeoutException, NoSuchElementException) as e:
+        logger.error(f"Test failed due to an unexpected error: {e}")
         pytest.fail(f"Test failed due to an unexpected error: {e}")
 
 

@@ -1,0 +1,81 @@
+2026-01-06 20:34:26 [INFO] This is the fixture setup for driver
+2026-01-06 20:34:26 [DEBUG] Selenium Manager binary found at: C:\Data\PythonProjectClass2\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-01-06 20:34:26 [DEBUG] Executing process: C:\Data\PythonProjectClass2\.venv\Lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-01-06 20:34:27 [DEBUG] chromedriver not found in PATH
+2026-01-06 20:34:27 [DEBUG] chrome detected at C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-01-06 20:34:27 [DEBUG] Detected browser: chrome 143.0.7499.170
+2026-01-06 20:34:27 [DEBUG] Required driver: chromedriver 143.0.7499.169
+2026-01-06 20:34:27 [DEBUG] chromedriver 143.0.7499.169 already in the cache
+2026-01-06 20:34:27 [DEBUG] Driver path: C:\Users\hagai.tregerman\.cache\selenium\chromedriver\win64\143.0.7499.169\chromedriver.exe
+2026-01-06 20:34:27 [DEBUG] Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2026-01-06 20:34:27 [DEBUG] Started executable: `C:\Users\hagai.tregerman\.cache\selenium\chromedriver\win64\143.0.7499.169\chromedriver.exe` in a child process with pid: 2264 using 0 to output -3
+2026-01-06 20:34:28 [DEBUG] POST http://localhost:56104/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'goog:chromeOptions': {'extensions': [], 'binary': 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe', 'args': []}}}}
+2026-01-06 20:34:28 [DEBUG] Starting new HTTP connection (1): localhost:56104
+2026-01-06 20:34:31 [DEBUG] http://localhost:56104 "POST /session HTTP/1.1" 200 0
+2026-01-06 20:34:31 [DEBUG] Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"143.0.7499.170","chrome":{"chromedriverVersion":"143.0.7499.169 (164b20aab62509dad21fd46383951aeec084ad1e-refs/branch-heads/7499@{#3399})","userDataDir":"C:\\Users\\HAGAI~1.TRE\\AppData\\Local\\Temp\\1\\scoped_dir2264_1137495802"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:56777"},"goog:processID":18400,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"605527a8e829ed169bb39326fe7d430f"}} | headers=HTTPHeaderDict({'Content-Length': '915', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:31 [DEBUG] Finished Request
+2026-01-06 20:34:31 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/window/maximize {}
+2026-01-06 20:34:31 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/window/maximize HTTP/1.1" 200 0
+2026-01-06 20:34:31 [DEBUG] Remote response: status=200 | data={"value":{"height":1048,"width":1936,"x":-8,"y":-8}} | headers=HTTPHeaderDict({'Content-Length': '52', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:31 [DEBUG] Finished Request
+2026-01-06 20:34:31 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/url {'url': 'https://automationexercise.com/login'}
+2026-01-06 20:34:37 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/url HTTP/1.1" 200 0
+2026-01-06 20:34:37 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:37 [DEBUG] Finished Request
+2026-01-06 20:34:37 [INFO] Locate username and password fields
+2026-01-06 20:34:37 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element {'using': 'css selector', 'value': '[name="email"]'}
+2026-01-06 20:34:37 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element HTTP/1.1" 200 0
+2026-01-06 20:34:37 [DEBUG] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.3"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:37 [DEBUG] Finished Request
+2026-01-06 20:34:37 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element {'using': 'css selector', 'value': '[name="password"]'}
+2026-01-06 20:34:37 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element HTTP/1.1" 200 0
+2026-01-06 20:34:37 [DEBUG] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.4"}} | headers=HTTPHeaderDict({'Content-Length': '125', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:37 [DEBUG] Finished Request
+2026-01-06 20:34:37 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.3/value {'text': 'hagai.tregerman@gmail.com', 'value': ['h', 'a', 'g', 'a', 'i', '.', 't', 'r', 'e', 'g', 'e', 'r', 'm', 'a', 'n', '@', 'g', 'm', 'a', 'i', 'l', '.', 'c', 'o', 'm']}
+2026-01-06 20:34:38 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.3/value HTTP/1.1" 200 0
+2026-01-06 20:34:38 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:38 [DEBUG] Finished Request
+2026-01-06 20:34:38 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.4/value {'text': 'KMsuTYNyY@Q5y', 'value': ['K', 'M', 's', 'u', 'T', 'Y', 'N', 'y', 'Y', '@', 'Q', '5', 'y']}
+2026-01-06 20:34:39 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.4/value HTTP/1.1" 200 0
+2026-01-06 20:34:39 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:39 [DEBUG] Finished Request
+2026-01-06 20:34:39 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.4/value {'text': '\ue006', 'value': ['\ue006']}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.29F0986E6FE4B4B00808C67F9C18F34F.e.4/value HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element {'using': 'xpath', 'value': "//header[@id='header']//a//b"}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.87"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] GET http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.87/text {}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "GET /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.87/text HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":"Hagai Tregerman"} | headers=HTTPHeaderDict({'Content-Length': '27', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element {'using': 'xpath', 'value': "//a[@href='/logout']"}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){var h=this||self;\nfunction aa(a){var b=typeof...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88'}]}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/execute/sync HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] GET http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88/enabled {}
+2026-01-06 20:34:54 [DEBUG] http://localhost:56104 "GET /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88/enabled HTTP/1.1" 200 0
+2026-01-06 20:34:54 [DEBUG] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:34:54 [DEBUG] Finished Request
+2026-01-06 20:34:54 [DEBUG] POST http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88/click {}
+2026-01-06 20:35:01 [DEBUG] http://localhost:56104 "POST /session/605527a8e829ed169bb39326fe7d430f/element/f.3A5C4D8435E0CB9244CD032CB707B1A1.d.7D60D943A75A294C5E9F73BD5D8C86C9.e.88/click HTTP/1.1" 200 0
+2026-01-06 20:35:01 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:35:01 [DEBUG] Finished Request
+2026-01-06 20:35:01 [DEBUG] GET http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/url {}
+2026-01-06 20:35:01 [DEBUG] http://localhost:56104 "GET /session/605527a8e829ed169bb39326fe7d430f/url HTTP/1.1" 200 0
+2026-01-06 20:35:01 [DEBUG] Remote response: status=200 | data={"value":"https://automationexercise.com/login"} | headers=HTTPHeaderDict({'Content-Length': '48', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:35:01 [DEBUG] Finished Request
+2026-01-06 20:35:01 [DEBUG] GET http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f/url {}
+2026-01-06 20:35:01 [DEBUG] http://localhost:56104 "GET /session/605527a8e829ed169bb39326fe7d430f/url HTTP/1.1" 200 0
+2026-01-06 20:35:01 [DEBUG] Remote response: status=200 | data={"value":"https://automationexercise.com/login"} | headers=HTTPHeaderDict({'Content-Length': '48', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:35:01 [DEBUG] Finished Request
+2026-01-06 20:35:01 [DEBUG] DELETE http://localhost:56104/session/605527a8e829ed169bb39326fe7d430f {}
+2026-01-06 20:35:01 [DEBUG] http://localhost:56104 "DELETE /session/605527a8e829ed169bb39326fe7d430f HTTP/1.1" 200 0
+2026-01-06 20:35:01 [DEBUG] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-01-06 20:35:01 [DEBUG] Finished Request
